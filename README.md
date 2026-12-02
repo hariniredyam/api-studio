@@ -49,7 +49,7 @@ node --check server\db.js
 node --check server\dbSettings.js
 ```
 
-Backend health endpoints are `http://localhost:5000/api/health` and `http://localhost:5000/api/db-health`.
+Backend health endpoints are `http://localhost:5000/`, `http://localhost:5000/api/health`, and `http://localhost:5000/api/db-health`. The root route and `/api/health` check backend availability; `/api/db-health` checks PostgreSQL connectivity.
 
 ## Database schema
 

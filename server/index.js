@@ -28,6 +28,13 @@ app.use(
 app.use(express.json({ limit: "5mb" }));
 app.use("/api/auth", authRoutes);
 
+app.get("/", (req, res) => {
+  res.json({
+    status: "ok",
+    message: "API Studio backend is running",
+  });
+});
+
 // Check backend status
 app.get("/api/health", (req, res) => {
   res.json({
