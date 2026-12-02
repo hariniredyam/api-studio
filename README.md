@@ -53,4 +53,4 @@ Backend health endpoints are `http://localhost:5000/`, `http://localhost:5000/ap
 
 ## Database schema
 
-Apply `server\schema.sql` to the configured PostgreSQL database when setting it up. The backend also applies compatible user-scoping and ownership constraints during startup.
+The backend creates the application tables and applies the required additive schema updates during startup. `server\schema.sql` remains available for manual database setup; startup schema updates do not reassign existing rows to users.
