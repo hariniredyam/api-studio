@@ -1,0 +1,337 @@
+.documentation-page {
+  width: calc(100% - 40px);
+  max-width: 1100px;
+  margin: 40px auto 64px;
+}
+
+.documentation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.documentation-header h1 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.documentation-header p {
+  margin: 0;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.documentation-export-button {
+  flex: 0 0 auto;
+  padding: 9px 13px;
+  border: 1px solid rgba(52, 120, 212, 0.18);
+  border-radius: 6px;
+  background: #3478d4;
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.documentation-export-button:hover:not(:disabled),
+.documentation-export-button:focus-visible:not(:disabled) {
+  border-color: rgba(40, 100, 181, 0.32);
+  background: #2864b5;
+}
+
+.documentation-export-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.documentation-collection,
+.documentation-empty {
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(15 23 42 / 4%);
+}
+
+.documentation-collection + .documentation-collection {
+  margin-top: 12px;
+}
+
+.documentation-collection-title {
+  margin: 0;
+  padding: 13px 16px;
+  border-bottom: 1px solid #e8edf4;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.documentation-request-list {
+  display: grid;
+  gap: 5px;
+  padding: 7px;
+}
+
+.documentation-request {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  min-width: 0;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.documentation-request-top {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.documentation-request-heading {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
+}
+
+.documentation-request-heading h3 {
+  min-width: 0;
+  margin: 0;
+  color: #1e293b;
+  font-size: 16px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.documentation-method {
+  display: inline-flex;
+  flex: 0 0 auto;
+  min-width: 54px;
+  justify-content: center;
+  padding: 4px 7px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.documentation-method-get {
+  background: #edf3ee;
+  color: #42614f;
+}
+
+.documentation-method-post {
+  background: var(--primary-soft);
+  color: var(--primary-strong);
+}
+
+.documentation-method-put {
+  background: var(--sand-soft);
+  color: #796a52;
+}
+
+.documentation-method-patch {
+  background: #f0ebe6;
+  color: #655d54;
+}
+
+.documentation-method-delete {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.documentation-url {
+  min-width: 0;
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.documentation-section {
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #e8edf4;
+  border-radius: 7px;
+  background: #fcfdff;
+}
+
+.documentation-request-content {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 6px;
+}
+
+.documentation-section > h4 {
+  margin: 0 0 8px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.documentation-detail {
+  min-width: 0;
+}
+
+.documentation-detail + .documentation-detail,
+.documentation-detail + .documentation-muted {
+  margin-top: 8px;
+}
+
+.documentation-detail h5 {
+  margin: 0 0 6px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.documentation-detail pre {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px;
+  overflow: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #334155;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.documentation-muted,
+.documentation-response-meta,
+.documentation-message {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.documentation-response-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 12px;
+  margin-bottom: 8px;
+}
+
+.documentation-response-meta strong {
+  color: #334155;
+}
+
+.documentation-response-stat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.documentation-empty {
+  display: grid;
+  min-height: 230px;
+  align-content: center;
+  justify-items: center;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.documentation-empty h2 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.documentation-empty p {
+  max-width: 400px;
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.documentation-empty a {
+  margin-top: 16px;
+  color: var(--primary-strong);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.documentation-empty a:hover,
+.documentation-empty a:focus-visible {
+  text-decoration: underline;
+}
+
+.documentation-message {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 700px) {
+  .documentation-page {
+    width: calc(100% - 32px);
+    margin: 28px auto 40px;
+  }
+
+  .documentation-header {
+    margin-bottom: 20px;
+  }
+
+  .documentation-header {
+    align-items: flex-start;
+  }
+
+  .documentation-header h1 {
+    font-size: 25px;
+  }
+
+  .documentation-request-list {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .documentation-request {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .documentation-request-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .documentation-section {
+    padding: 10px;
+  }
+
+  .documentation-collection-title {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}

@@ -1,1 +1,64 @@
 @import "tailwindcss";
+
+:root {
+  font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #303b34;
+  background-color: #f7f8f5;
+  color-scheme: light;
+
+  --app-bg: #f7f8f5;
+  --secondary-bg: #e5ebe3;
+  --panel: #ffffff;
+  --panel-alt: #f3f5f1;
+  --panel-soft: #f8f8f6;
+  --border: #dfe5df;
+  --border-strong: #d3d9d2;
+  --text: #303b34;
+  --muted: #57635d;
+  --primary: #718675;
+  --primary-strong: #5d7367;
+  --primary-soft: rgba(113, 134, 117, 0.12);
+  --sand: #d9cbb8;
+  --sand-soft: rgba(217, 203, 184, 0.22);
+  --success-bg: #edf3ee;
+  --success-text: #48614d;
+  --error-bg: #f9efee;
+  --error-text: #7a3d34;
+  --shadow-sm: 0 8px 18px rgba(48, 59, 52, 0.04);
+  --shadow-md: 0 12px 26px rgba(48, 59, 52, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--app-bg);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  background: var(--app-bg);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

@@ -1,0 +1,380 @@
+.topbar {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  gap: 16px;
+  padding: 0 18px;
+  border-bottom: 1px solid #e4e7ec;
+  background: #ffffff;
+}
+
+.topbar-brand {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 9px;
+  color: #202630;
+  font-size: 15px;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.topbar-brand-mark {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 7px;
+  background: #ff6c37;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.topbar-workspace {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 9px;
+  border: 1px solid #e7e9ed;
+  border-radius: 7px;
+  color: #475467;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.topbar-workspace:hover {
+  background: #f8fafc;
+}
+
+.topbar-workspace-icon {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 5px;
+  background: #eef0f3;
+  color: #475467;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.topbar-workspace-chevron {
+  color: #98a2b3;
+}
+
+.topbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-right: auto;
+}
+
+.topbar-nav a {
+  padding: 8px 9px;
+  border-radius: 6px;
+  color: #667085;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.topbar-nav a:hover,
+.topbar-nav a:focus-visible {
+  background: #f2f4f7;
+  color: #344054;
+}
+
+.topbar-nav a.active {
+  background: #fff1eb;
+  color: #e85d2a;
+}
+
+.topbar-tools {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.topbar-search {
+  position: relative;
+  display: flex;
+  width: min(250px, 22vw);
+  height: 34px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+  border: 1px solid #e4e7ec;
+  border-radius: 7px;
+  background: #fbfcfd;
+  color: #98a2b3;
+}
+
+.topbar-search > span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.topbar-search input {
+  width: 100%;
+  height: 30px;
+  min-height: 30px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #344054;
+  font-size: 12px;
+}
+
+.topbar-search input:focus {
+  outline: 0;
+}
+
+.topbar-search-results {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  z-index: 50;
+  width: min(420px, 90vw);
+  max-height: 360px;
+  overflow: auto;
+  padding: 5px;
+  border: 1px solid #e4e7ec;
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgb(16 24 40 / 14%);
+}
+
+.topbar-search-results > button {
+  display: flex;
+  width: 100%;
+  min-height: 54px;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #344054;
+  text-align: left;
+}
+
+.topbar-search-results > button:hover {
+  background: #f8fafc;
+}
+
+.topbar-search-results p {
+  margin: 0;
+  padding: 12px;
+  color: #667085;
+  font-size: 12px;
+}
+
+.topbar-search-method {
+  width: 42px;
+  flex: 0 0 auto;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.topbar-search-method.method-get { color: #16835b; }
+.topbar-search-method.method-post { color: #d97706; }
+.topbar-search-method.method-put { color: #2563eb; }
+.topbar-search-method.method-patch { color: #7c3aed; }
+.topbar-search-method.method-delete { color: #dc2626; }
+
+.topbar-search-result-copy {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.topbar-search-result-copy strong,
+.topbar-search-result-copy small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topbar-search-result-copy strong {
+  font-size: 12px;
+}
+
+.topbar-search-result-copy small {
+  color: #98a2b3;
+  font-size: 10px;
+}
+
+.topbar-menu-wrap {
+  position: relative;
+}
+
+.topbar-tool-button,
+.topbar-profile-button {
+  display: flex;
+  height: 34px;
+  min-height: 34px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #475467;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.topbar-tool-button:hover,
+.topbar-tool-button.active,
+.topbar-profile-button:hover {
+  border-color: #e4e7ec;
+  background: #f8fafc;
+}
+
+.topbar-profile-avatar {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9edf3;
+  color: #475467;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.topbar-user-name {
+  max-width: 112px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topbar-popover {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  z-index: 50;
+  display: grid;
+  min-width: 220px;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #e4e7ec;
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgb(16 24 40 / 14%);
+  color: #344054;
+  font-size: 12px;
+}
+
+.topbar-popover strong {
+  font-size: 12px;
+}
+
+.topbar-popover small {
+  margin-top: -6px;
+  color: #667085;
+  font-size: 11px;
+}
+
+.topbar-settings-menu label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475467;
+  font-size: 12px;
+}
+
+.topbar-settings-menu input {
+  width: 14px;
+  height: 14px;
+  min-height: 14px;
+  accent-color: #ff6c37;
+}
+
+.topbar-profile-menu button {
+  height: 34px;
+  min-height: 34px;
+  padding: 0 9px;
+  border: 1px solid #e4e7ec;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #344054;
+  text-align: left;
+}
+
+.topbar-profile-menu button:hover {
+  background: #f8fafc;
+}
+
+@media (max-width: 1100px) {
+  .topbar {
+    gap: 9px;
+    padding: 0 12px;
+  }
+
+  .topbar-nav {
+    margin-left: auto;
+  }
+
+  .topbar-nav a {
+    padding: 8px 6px;
+    font-size: 11px;
+  }
+
+  .topbar-workspace {
+    display: none;
+  }
+
+  .topbar-tools {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    min-height: 54px;
+    flex-wrap: wrap;
+    padding: 8px 10px;
+  }
+
+  .topbar-nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    margin: 0;
+  }
+
+  .topbar-nav a {
+    flex: 0 0 auto;
+    font-size: 11px;
+  }
+
+  .topbar-tools {
+    flex: 1 1 auto;
+    justify-content: flex-end;
+  }
+
+  .topbar-search {
+    width: min(210px, 38vw);
+  }
+
+  .topbar-profile-button {
+    padding: 0 4px;
+  }
+
+  .topbar-user-name,
+  .topbar-tool-button {
+    display: none;
+  }
+}

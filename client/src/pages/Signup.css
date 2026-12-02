@@ -1,0 +1,121 @@
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--app-bg);
+  padding: 24px;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+  padding: 32px 28px;
+}
+
+.signup-title {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+}
+
+.signup-subtitle {
+  margin: 8px 0 24px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-group label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.field-group input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 1rem;
+  color: var(--text);
+  background: #fff;
+}
+
+.field-group input:focus {
+  outline: 3px solid rgba(113, 134, 117, 0.12);
+  border-color: var(--primary);
+}
+
+.input-error {
+  border-color: #b66a5d !important;
+}
+
+.field-error {
+  color: var(--error-text);
+  font-size: 0.82rem;
+}
+
+.signup-button {
+  margin-top: 8px;
+  background: #3478d4;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  height: 48px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.signup-button:hover {
+  background: #2864b5;
+}
+
+.signup-message {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  border: 1px solid rgba(113, 134, 117, 0.2);
+  color: var(--primary-strong);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.login-text {
+  margin: 4px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.login-text a {
+  color: var(--primary-strong);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
